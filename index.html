@@ -1,167 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-key="title">Currículum Web - Francisco José Anillo Carrasco</title>
+  <meta name="description" content="Portfolio profesional de Francisco José Anillo Carrasco, ingeniero informático especializado en datos, ciberseguridad y desarrollo de software.">
+  <meta name="theme-color" content="#07111f">
+  <title>Francisco José Anillo Carrasco — Ingeniero informático</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="language-selector">
-    <button data-lang="es">ES</button>
-    <button data-lang="en">EN</button>
-    <button data-lang="fr">FR</button>
-  </div>
-  <header class="header">
-    <h1 data-key="h1">Francisco José Anillo Carrasco</h1>
-    <p data-key="p_header">Ingeniero Informático | Amante de la tecnología</p>
+  <a class="skip-link" href="#main" data-key="skip_link">Saltar al contenido</a>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Francisco José Anillo Carrasco — Inicio">
+      <span class="brand-mark" aria-hidden="true">FJ</span>
+      <span class="brand-name">Francisco Anillo</span>
+    </a>
+    <nav class="main-nav" data-i18n-aria-label="nav_label" aria-label="Navegación principal">
+      <a href="#experiencia" data-key="nav_experience">Experiencia</a>
+      <a href="#proyectos" data-key="nav_projects">Proyectos</a>
+      <a href="#formacion" data-key="nav_education">Formación</a>
+      <a href="#contacto" data-key="nav_contact">Contacto</a>
+    </nav>
+    <div class="language-selector" role="group" data-i18n-aria-label="language_label" aria-label="Seleccionar idioma">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
   </header>
-  
-  <main>
-    <section class="profile">
-      <h2 data-key="h2_profile">Perfil Profesional</h2>
-      <p data-key="p_profile">Soy un Ingeniero Informático apasionado por la innovación y el desarrollo de soluciones tecnológicas eficientes. Mi objetivo es aplicar mis conocimientos en proyectos desafiantes que impulsen el cambio.</p>
+
+  <main id="main">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-key="hero_eyebrow">Ingeniero informático · Sevilla</span></p>
+        <h1 id="hero-title" data-key="hero_title">Francisco José<br><span>Anillo Carrasco.</span></h1>
+        <p class="hero-lead" data-key="hero_lead">Conecto software, datos y ciberseguridad para que sistemas complejos funcionen con precisión.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="Curriculum_Francisco_Jose_Anillo_Carrasco.pdf" download><span data-key="download_cv">Descargar CV</span><span aria-hidden="true">↘</span></a>
+          <a class="button button-ghost" href="#proyectos"><span data-key="see_projects">Ver proyectos</span><span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <aside class="hero-card" data-i18n-aria-label="summary_label" aria-label="Resumen profesional">
+        <div class="hero-card-top">
+          <span class="mono" data-key="focus_label">ENFOQUE ACTUAL</span>
+          <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <p class="hero-card-title" data-key="focus_title">Operación de datos en entornos internacionales de telecomunicaciones.</p>
+        <div class="hero-card-footer"><span>Sopra Steria</span><span>2023—<span data-key="present">Hoy</span></span></div>
+      </aside>
+      <div class="hero-index mono" aria-hidden="true">01 / 07</div>
     </section>
 
-    <section class="skills">
-      <h2 data-key="h2_skills">Habilidades</h2>
-      <ul>
-        <li data-key="skill1">Desarrollo Frontend (HTML, CSS, JavaScript, React)</li>
-        <li data-key="skill2">Desarrollo Backend (Node.js, Python, Java)</li>
-        <li data-key="skill3">Gestión de Bases de Datos (MySQL, MongoDB, Oracle SQL)</li>
-        <li data-key="skill4">Trabajo en equipo y liderazgo</li>
-      </ul>
-    </section>
-
-    <section class="experience">
-      <h2 data-key="h2_experience">Experiencia Profesional</h2>
-      <div class="job">
-        <h3 data-key="job1_title">Personal IT</h3>
-        <p><strong data-key="job1_company">Master Class Hispania</strong> | <span data-key="job1_date">Marzo 2022 - Septiembre 2022</span></p>
-        <p data-key="job1_description">Diseño, desarrollo y mantenimiento de un servicio en Wordpress para la reproducción de cursos en línea haciendo énfasis en la Experiencia de usuario.</p>
-      </div>
-      <div class="job">
-        <h3 data-key="job2_title">Staff/Assistant</h3>
-        <p><strong data-key="job2_company">Earnest & Young</strong> | <span data-key="job2_date">Septiembre 2022 - Abril 2023</span></p>
-        <p data-key="job2_description">Consultor en ciberseguridad con conocimientos en el Esquema Nacional de Seguridad así como otras normativas en ciberseguridad Europeas.</p>
-      </div>
-      <div class="job">
-        <h3 data-key="job3_title">Exploitant</h3>
-        <p><strong data-key="job3_company">Sopra Steria</strong> | <span data-key="job3_date">Mayo 2023 - Actualidad</span></p>
-        <p data-key="job3_description">Explotación de las bases de datos de un cliente internacional en el ámbito de las Telecomunicaciones.</p>
+    <section class="metrics" data-i18n-aria-label="metrics_label" aria-label="Datos destacados">
+      <div class="section-wrap metrics-grid">
+        <div class="metric"><strong>2022</strong><span data-key="metric_experience">Inicio profesional</span></div>
+        <div class="metric"><strong>03</strong><span data-key="metric_projects">Proyectos destacados</span></div>
+        <div class="metric"><strong>16</strong><span data-key="metric_courses">Cursos especializados</span></div>
+        <div class="metric"><strong>03</strong><span data-key="metric_languages">Idiomas de trabajo</span></div>
       </div>
     </section>
 
-    <section class="education">
-      <h2 data-key="h2_education">Educación Superior</h2>
-      <p><strong data-key="education1">Grado en Ingeniería Informática - Ingeniería del Software</strong> | <span data-key="education1_uni">Universidad de Sevilla</span></p>
-      <p><strong data-key="education2">Master Universitario en Ingeniería Informática</strong> | <span data-key="education2_uni">Universidad de Sevilla</span></p>
-      <p><strong data-key="education3">Doctorado en Ingeniería Informática</strong> | <span data-key="education3_uni">Universidad de Sevilla</span></p>
-      
-      <h2 data-key="h2_courses">Cursos</h2>
-      <p><strong data-key="course1">Curso de Seguridad en el Correo Electrónico</strong> | <span data-key="course1_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course2">CURSO SEGURIDAD EN INFRAESTRUCTURAS DE RED</strong> | <span data-key="course2_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course3">CURSO DE NAVEGACIÓN SEGURA</strong> | <span data-key="course3_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course4">CURSO DE GESTIÓN DE CIBERCRISIS</strong> | <span data-key="course4_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course5">CURSO DE SEGURIDAD DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES</strong> | <span data-key="course5_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course6">CURSO DE RANSOMWARE</strong> | <span data-key="course6_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course7">CURSO DE SEGURIDAD EN DISPOSITIVOS MÓVILES</strong> | <span data-key="course7_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course8">NUEVO ESQUEMA NACIONAL DE SEGURIDAD (ENS)</strong> | <span data-key="course8_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course9">CURSO DE ANÁLISIS Y GESTIÓN DE RIESGOS DE LOS SISTEMAS DE INFORMACIÓN</strong> | <span data-key="course9_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course10">CURSO BÁSICO STIC - SEGURIDAD EN ENTORNOS WINDOWS</strong> | <span data-key="course10_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course11">CURSO BÁSICO DE CIBERSEGURIDAD</strong> | <span data-key="course11_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course12">CURSO BÁSICO DE FUNDAMENTOS LINUX</strong> | <span data-key="course12_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course13">AUDITORÍAS EN EL ENS</strong> | <span data-key="course13_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course14">APROXIMACIÓN PRÁCTICA AL ESQUEMA NACIONAL DE SEGURIDAD</strong> | <span data-key="course14_ccn">Centro Criptográfico Nacional</span></p>
-      <p><strong data-key="course15">HTML & CSS - Certification Course for Beginners</strong> | <span data-key="course15_udemy">Udemy</span></p>
-      <p><strong data-key="course16">JavaScript: Desde cero con NodeJS</strong> | <span data-key="course16_udemy">Udemy</span></p>
-    </section>
-    <h2 data-key="h2_badges">Insignias</h2>
-    <section class="insignia">
-      <img src="insignia-telefonica.png" alt="Insignia Líderes Universitarios Telefónica" style="width: 750px; margin-top: 10px;">
-      <p data-key="badge_p">Insignia Líderes Universitarios Telefónica</p>
-    </section>
-
-    <h2 data-key="h2_languages">Idiomas</h2>
-    <section class="languages">
-      <ul>
-        <li data-key="language1">Español: Nativo</li>
-        <li data-key="language2">Inglés: C1 </li>
-        <li data-key="language3">Francés: B2</li>
-      </ul>
-    <h2 data-key="h2_projects">Proyectos Destacados</h2>
-
-
-    <section class="projects">
-      <div class="project">
-        <h3 data-key="project1_title">Gestor de Tareas</h3>
-        <p data-key="project1_desc">Aplicación web para la organización de tareas diarias.</p>
-        <a href="https://github.com/TFGfraanicardandorsan/Backend" target="_blank" data-key="project1_backend">Ver Backend</a></br>
-        <a href="https://github.com/TFGfraanicardandorsan/frontend-flutter.git" target="_blank" data-key="project1_frontend">Ver Frontend</a>
+    <section class="profile section-wrap reveal" id="perfil" aria-labelledby="profile-title">
+      <div class="section-heading">
+        <p class="section-number mono">02 — <span data-key="profile_kicker">PERFIL</span></p>
+        <h2 id="profile-title" data-key="profile_title">Tecnología con criterio, ejecución con detalle.</h2>
       </div>
-      <div class="project">
-        <h3 data-key="project2_title">Bot para el resumen de normativas de la Universidad de Sevilla</h3>
-        <p data-key="project2_desc">Herramienta para resumir y contestar preguntas a través del Procesamiento de Lenguaje Natural de la Universidad de Sevilla.</p>
-        <a href="https://github.com/FranAnillo/bot-normativas-us" target="_blank" data-key="project2_link">Ver proyecto</a>
-      </div>
-      <div class="project">
-        <h3 data-key="project3_title">Portal Educativo</h3>
-        <p data-key="project3_desc">Plataforma de aprendizaje en línea con cursos interactivos.</p>
-        <a href="https://github.com/iTeaching/Back-End" target="_blank" data-key="project3_link">Ver proyecto</a>
+      <div class="profile-body">
+        <p class="profile-intro" data-key="profile_intro">Ingeniero informático con una trayectoria que une desarrollo de producto, consultoría en ciberseguridad y operación de bases de datos.</p>
+        <p data-key="profile_text">Me interesa convertir la complejidad técnica en soluciones fiables y comprensibles. Trabajo bien en contextos multidisciplinares, con especial atención a la calidad, la seguridad y la experiencia de las personas que usan cada sistema.</p>
+        <div class="social-row">
+          <a href="mailto:franciscojoseanillocarrasco@gmail.com">Email <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/francisco-jos%C3%A9-anillo-carrasco-805744200/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/FranAnillo" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
-    
-    <section class="contact">
-      <h2 data-key="h2_contact">Contacto</h2>
-      <p><span data-key="contact_email">Email:</span> <a href="mailto:franciscojoseanillocarrasco@gmail.com">franciscojoseanillocarrasco@gmail.com</a></p>
-      <p><span data-key="contact_linkedin">LinkedIn:</span> <a href="https://www.linkedin.com/in/francisco-jos%C3%A9-anillo-carrasco-805744200/" target="_blank">linkedin.com/in/francisco-josé-anillo-carrasco</a></p>
-      <p><span data-key="contact_github">GitHub:</span> <a href="https://github.com/FranAnillo" target="_blank">github.com/FranAnillo</a></p>
-      <button onclick="downloadCV()" data-key="download_cv">Descargar Currículum</button>
+    <section class="experience section-wrap reveal" id="experiencia" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="section-number mono">03 — <span data-key="experience_kicker">EXPERIENCIA</span></p>
+        <h2 id="experience-title" data-key="experience_title">Tres perspectivas sobre un mismo oficio.</h2>
+      </div>
+      <div class="timeline">
+        <article class="job current">
+          <div class="job-meta"><span class="job-year">2023—<span data-key="present">Hoy</span></span><span class="job-state" data-key="current_role">Rol actual</span></div>
+          <div class="job-content"><p class="job-company">Sopra Steria</p><h3 data-key="job3_title">Exploitant</h3><p data-key="job3_description">Operación de bases de datos para un cliente internacional del sector de las telecomunicaciones.</p></div>
+          <span class="job-index mono">01</span>
+        </article>
+        <article class="job">
+          <div class="job-meta"><span class="job-year">2022—2023</span></div>
+          <div class="job-content"><p class="job-company">Ernst &amp; Young</p><h3 data-key="job2_title">Staff / Assistant</h3><p data-key="job2_description">Consultoría de ciberseguridad, con foco en el Esquema Nacional de Seguridad y normativa europea.</p></div>
+          <span class="job-index mono">02</span>
+        </article>
+        <article class="job">
+          <div class="job-meta"><span class="job-year">2022</span></div>
+          <div class="job-content"><p class="job-company">Master Class Hispania</p><h3 data-key="job1_title">Personal IT</h3><p data-key="job1_description">Diseño, desarrollo y mantenimiento de una plataforma WordPress para cursos online, con especial atención a la experiencia de usuario.</p></div>
+          <span class="job-index mono">03</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills-band reveal" aria-labelledby="skills-title">
+      <div class="section-wrap">
+        <div class="section-heading compact"><p class="section-number mono">04 — <span data-key="skills_kicker">CAPACIDADES</span></p><h2 id="skills-title" data-key="skills_title">Un perfil que cruza disciplinas.</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon mono">&lt;/&gt;</span><h3 data-key="skill_dev_title">Desarrollo</h3><p>HTML · CSS · JavaScript · React · Node.js · Python · Java</p></article>
+          <article class="skill-card featured"><span class="skill-icon mono">DB</span><h3 data-key="skill_data_title">Datos</h3><p>MySQL · MongoDB · Oracle SQL · <span data-key="skill_data_ops">Operación de bases de datos</span></p></article>
+          <article class="skill-card"><span class="skill-icon mono">//</span><h3 data-key="skill_security_title">Ciberseguridad</h3><p>ENS · <span data-key="skill_risk">Gestión de riesgos</span> · <span data-key="skill_audit">Auditoría</span> · STIC</p></article>
+          <article class="skill-card"><span class="skill-icon mono">+</span><h3 data-key="skill_collab_title">Colaboración</h3><p data-key="skill_collab_text">Trabajo en equipo · Liderazgo · Comunicación técnica</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section-wrap reveal" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading"><p class="section-number mono">05 — <span data-key="projects_kicker">PROYECTOS</span></p><h2 id="projects-title" data-key="projects_title">Ideas convertidas en producto.</h2></div>
+      <div class="projects-list">
+        <article class="project-card project-featured">
+          <div class="project-topline"><span class="project-number mono">01</span><div class="tags"><span>NLP</span><span data-key="tag_automation">Automatización</span></div></div>
+          <div class="project-copy"><h3 data-key="project2_title">Bot de normativas de la Universidad de Sevilla</h3><p data-key="project2_desc">Herramienta que resume normativa y responde preguntas mediante procesamiento de lenguaje natural.</p></div>
+          <a class="project-link" href="https://github.com/FranAnillo/bot-normativas-us" target="_blank" rel="noopener noreferrer"><span data-key="view_project">Ver proyecto</span><span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-number mono">02</span><div class="tags"><span>Web app</span><span>Flutter</span></div></div>
+          <div class="project-copy"><h3 data-key="project1_title">Gestor de tareas</h3><p data-key="project1_desc">Aplicación web para organizar y dar seguimiento a las tareas diarias.</p></div>
+          <div class="project-links"><a class="project-link" href="https://github.com/TFGfraanicardandorsan/Backend" target="_blank" rel="noopener noreferrer"><span data-key="project1_backend">Backend</span><span aria-hidden="true">↗</span></a><a class="project-link" href="https://github.com/TFGfraanicardandorsan/frontend-flutter.git" target="_blank" rel="noopener noreferrer"><span data-key="project1_frontend">Frontend</span><span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-number mono">03</span><div class="tags"><span>E-learning</span><span>Full-stack</span></div></div>
+          <div class="project-copy"><h3 data-key="project3_title">Portal educativo</h3><p data-key="project3_desc">Plataforma de aprendizaje online construida para ofrecer cursos interactivos.</p></div>
+          <a class="project-link" href="https://github.com/iTeaching/Back-End" target="_blank" rel="noopener noreferrer"><span data-key="view_project">Ver proyecto</span><span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="education section-wrap reveal" id="formacion" aria-labelledby="education-title">
+      <div class="section-heading"><p class="section-number mono">06 — <span data-key="education_kicker">FORMACIÓN</span></p><h2 id="education-title" data-key="education_title">Aprender como práctica continua.</h2></div>
+      <div class="education-layout">
+        <div class="degrees">
+          <article class="degree"><span class="degree-mark" aria-hidden="true">↳</span><div><h3 data-key="education3">Doctorado en Ingeniería Informática</h3><p data-key="university_seville">Universidad de Sevilla</p></div></article>
+          <article class="degree"><span class="degree-mark" aria-hidden="true">↳</span><div><h3 data-key="education2">Máster Universitario en Ingeniería Informática</h3><p data-key="university_seville">Universidad de Sevilla</p></div></article>
+          <article class="degree"><span class="degree-mark" aria-hidden="true">↳</span><div><h3 data-key="education1">Grado en Ingeniería Informática — Ingeniería del Software</h3><p data-key="university_seville">Universidad de Sevilla</p></div></article>
+        </div>
+        <aside class="language-card">
+          <p class="mono" data-key="languages_title">IDIOMAS</p>
+          <div class="language-line"><span data-key="spanish">Español</span><strong data-key="native">Nativo</strong></div>
+          <div class="language-line"><span data-key="english">Inglés</span><strong>C1</strong></div>
+          <div class="language-line"><span data-key="french">Francés</span><strong>B2</strong></div>
+        </aside>
+      </div>
+      <div class="credential-grid">
+        <article class="badge-card">
+          <div class="badge-image-wrap"><img src="insignia-telefonica.png" alt="Insignia Líderes Digitales Universitarios de Telefónica" loading="lazy"></div>
+          <div><p class="mono" data-key="recognition">RECONOCIMIENTO</p><h3 data-key="badge_title">Líderes Digitales Universitarios</h3><p>Telefónica · 2025</p></div>
+        </article>
+        <details class="courses">
+          <summary><span><span class="mono" data-key="courses_eyebrow">FORMACIÓN ESPECIALIZADA</span><strong data-key="courses_title">16 cursos en ciberseguridad y desarrollo</strong></span><span class="summary-action" aria-hidden="true">+</span></summary>
+          <div class="course-list">
+            <p data-key="course1">Seguridad en el correo electrónico</p><p data-key="course2">Seguridad en infraestructuras de red</p><p data-key="course3">Navegación segura</p><p data-key="course4">Gestión de cibercrisis</p><p data-key="course5">Seguridad de las tecnologías de la información y las comunicaciones</p><p data-key="course6">Ransomware</p><p data-key="course7">Seguridad en dispositivos móviles</p><p data-key="course8">Nuevo Esquema Nacional de Seguridad (ENS)</p><p data-key="course9">Análisis y gestión de riesgos de los sistemas de información</p><p data-key="course10">Seguridad en entornos Windows</p><p data-key="course11">Fundamentos de ciberseguridad</p><p data-key="course12">Fundamentos Linux</p><p data-key="course13">Auditorías en el ENS</p><p data-key="course14">Aproximación práctica al ENS</p><p data-key="course15">HTML &amp; CSS — Certification Course for Beginners</p><p data-key="course16">JavaScript desde cero con Node.js</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact section-wrap reveal" id="contacto" aria-labelledby="contact-title">
+      <p class="section-number mono">07 — <span data-key="contact_kicker">CONTACTO</span></p>
+      <div class="contact-main"><h2 id="contact-title" data-key="contact_title">¿Construimos algo que importe?</h2><a class="contact-email" href="mailto:franciscojoseanillocarrasco@gmail.com">franciscojoseanillocarrasco@gmail.com <span aria-hidden="true">↗</span></a></div>
+      <div class="contact-footer"><p data-key="contact_text">Abierto a conversaciones sobre ingeniería, datos y tecnología.</p><div class="social-row"><a href="https://www.linkedin.com/in/francisco-jos%C3%A9-anillo-carrasco-805744200/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/FranAnillo" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p data-key="footer_p">© 2024 Francisco José Anillo Carrasco</p>
-  </footer>
-  <button class="back-to-top" onclick="scrollToTop()">↑</button>
-
+  <footer class="footer section-wrap"><p>© <span id="year">2026</span> Francisco José Anillo Carrasco</p><p class="mono" data-key="footer_note">DISEÑADO PARA SER CLARO. CONSTRUIDO PARA EVOLUCIONAR.</p></footer>
+  <button class="back-to-top" type="button" data-i18n-aria-label="back_to_top" aria-label="Volver arriba">↑</button>
   <script src="translations.js"></script>
   <script src="app.js"></script>
-  <script>
-    // Mostrar/Ocultar botón "Volver arriba"
-    window.addEventListener('scroll', function() {
-      const button = document.querySelector('.back-to-top');
-      if (window.scrollY > 200) {
-        button.style.display = 'flex'; // Mostrar el botón
-      } else {
-        button.style.display = 'none'; // Ocultar el botón
-      }
-    });
-
-    // Función para volver a la parte superior
-    function scrollToTop() {
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth' // Animación suave
-      });
-    }
-  </script>
-  <script>
-    function downloadCV() {
-      window.location.href = 'Curriculum_Francisco_Jose_Anillo_Carrasco.pdf';
-    }
-  </script>
-  
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-M9RXJ6SSS8"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-M9RXJ6SSS8');
-</script>
-
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M9RXJ6SSS8"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-M9RXJ6SSS8');</script>
 </body>
 </html>
