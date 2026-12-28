@@ -1435,3 +1435,10 @@ p {
     transform: none;
   }
 }
+
+.publication {padding-block: 36px 56px; border-top: 1px solid var(--line)}
+.publication h2 {max-width: 46ch; font-size:clamp(1.45rem,3vw,2.4rem); line-height:1.16; margin:18px 0;letter-spacing:-.035em}
+.publication .mono,.publication a:hover {color:var(--blue)}
+.publication .social-row {margin-top:20px}
+.social-row {flex-wrap:wrap}
+.hero-card-title {overflow-wrap:anywhere;hyphens:auto}
